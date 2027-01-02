@@ -6,7 +6,7 @@
 #
 cachetools==4.2.4
     # via google-auth
-certifi==2021.5.30
+certifi==2026.11.20
     # via requests
 charset-normalizer==2.0.6
     # via requests
@@ -41,7 +41,7 @@ pyasn1==0.4.8
     #   rsa
 pyasn1-modules==0.2.8
     # via google-auth
-requests==2.26.0
+requests==2.33.0
     # via
     #   google-api-core
     #   google-cloud-storage
